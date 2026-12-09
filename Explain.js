@@ -217,7 +217,7 @@ document.body.style.setProperty("--pokemon-color", pokemon.color);
                 We couldn't find the Pokémon you were looking for.
             </p>
 
-            <a href="index.html">
+            <a href="Pokemon.html">
                 Return to Pokédex
             </a>
 
