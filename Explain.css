@@ -1,0 +1,165 @@
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--pokemon-color);
+}
+#pokemonInfo{
+    max-width: 980px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.pokemon-header{
+    text-align: center;
+}
+.pokemon-header h1{
+    font-size: 48px;
+    margin: 10px 0;
+}
+.pokemon-number{
+    font-size: 30px;
+    color: #000000;
+    margin: 0;
+}
+
+#Pokemon {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.info-box {
+    background: #dddcdc;
+    padding: 15px;
+    border-radius: 8px;
+    min-width: 0;
+}
+.info-box h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+.info-box p,
+
+.description {
+    margin: 0;
+    overflow-wrap: anywhere;
+    word-wrap: break-word;
+}
+.description{
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.pokemon-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.2);
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.pokemon-sections {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas:
+        "basic description-stack"
+        "physical additional"
+        "stats stats";
+    gap: 20px;
+    align-items: start;
+}
+
+.basic-card { grid-area: basic; }
+.physical-card { grid-area: physical; }
+.additional-card { grid-area: additional; }
+.stats-card { grid-area: stats; }
+
+.description-stack {
+    grid-area: description-stack;
+    display: grid;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.description-card,
+.description-card {
+    margin-top: 0;
+}
+
+.stat-name {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.stat {
+    margin-bottom: 12px;
+}
+.stat:last-child {
+    margin-bottom: 0;
+}
+.stat-bar {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.stat-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4caf50, #81c784);
+    border-radius: 5px;
+}
+
+#img{
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+.stats-card {
+    min-height: 420px;
+}
+
+@media (max-width: 700px) {
+    .pokemon-sections {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "basic"
+            "physical"
+            "description-stack"
+            "additional"
+            "stats";
+    }
+
+    .description-stack {
+        display: grid;
+        gap: 20px;
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pokemon-header h1 {
+        font-size: 36px;
+    }
+}
+.back-button {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background-color: #f44336;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
