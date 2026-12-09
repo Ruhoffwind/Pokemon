@@ -10,6 +10,9 @@ const pokemonInfo = document.getElementById("pokemonInfo");
 const maxStat = 255;
 const maxTotal = 1275
 
+
+
+if (pokemon) {
 const hpPercentage =
     (pokemon.hp / maxStat) * 100;
 const attackPercentage =
@@ -25,9 +28,6 @@ const speedPercentage =
 const totalPercentage =
 (pokemon.total / maxTotal) * 100;
 document.body.style.setProperty("--pokemon-color", pokemon.color);
-
-if (pokemon) {
-
     pokemonInfo.innerHTML = `
     
     <section class="pokemon-header">
